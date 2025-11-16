@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\legion\\onedrive\\desktop\\3rd year\\1st semester\\عملي بيانيات\\lecture3\\lecture3\\opengl.sharedmodule\\src\\abstraction\\drawer.ixx",
+        "ProvidedModule": "Drawer",
+        "Includes": [],
+        "ImportedModules": [
+            {
+                "Name": "OpenGlShape",
+                "BMI": "C:\\Users\\LEGION\\OneDrive\\Desktop\\3rd year\\1st semester\\عملي بيانيات\\Lecture3\\Lecture3\\OpenGL.SharedModule\\x64\\Debug\\Temp\\OpenGlShape.ixx.ifc"
+            }
+        ],
+        "ImportedHeaderUnits": []
+    }
+}

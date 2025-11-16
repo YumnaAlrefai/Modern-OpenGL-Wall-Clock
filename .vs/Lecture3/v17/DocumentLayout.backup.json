@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LEGION\\OneDrive\\Desktop\\3rd year\\1st semester\\\u0639\u0645\u0644\u064A \u0628\u064A\u0627\u0646\u064A\u0627\u062A\\Lecture3\\Lecture3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD1361C1-640C-4342-9DA9-DA1C70A024B9}|GLProject\\GLProject.vcxproj|C:\\Users\\LEGION\\OneDrive\\Desktop\\3rd year\\1st semester\\\u0639\u0645\u0644\u064A \u0628\u064A\u0627\u0646\u064A\u0627\u062A\\Lecture3\\Lecture3\\GLProject\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FD1361C1-640C-4342-9DA9-DA1C70A024B9}|GLProject\\GLProject.vcxproj|solutionrelative:GLProject\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\LEGION\\OneDrive\\Desktop\\3rd year\\1st semester\\\u0639\u0645\u0644\u064A \u0628\u064A\u0627\u0646\u064A\u0627\u062A\\Lecture3\\Lecture3\\GLProject\\Main.cpp",
+              "RelativeDocumentMoniker": "GLProject\\Main.cpp",
+              "ToolTip": "C:\\Users\\LEGION\\OneDrive\\Desktop\\3rd year\\1st semester\\\u0639\u0645\u0644\u064A \u0628\u064A\u0627\u0646\u064A\u0627\u062A\\Lecture3\\Lecture3\\GLProject\\Main.cpp",
+              "RelativeToolTip": "GLProject\\Main.cpp",
+              "ViewState": "AgIAALgBAAAAAAAAAADwv8sBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T07:44:44.072Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
