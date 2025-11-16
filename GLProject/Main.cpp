@@ -16,8 +16,8 @@ using namespace glm;
 int width = 800;
 int height = 600;
 
-vec3 cameraPos = vec3(0.0f, 0.0f, 4.0f);
-vec3 cameraFront = vec3(0.0f, 0.0f, -1.0f);
+vec3 cameraPos = vec3(0.0f, 0.3f, -4.0f);
+vec3 cameraFront = vec3(0.0f, 0.0f, 1.0f);
 vec3 cameraUp = vec3(0.0f, 1.0f, 0.0f);
 
 void processInput(GLFWwindow *window)

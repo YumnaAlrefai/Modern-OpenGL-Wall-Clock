@@ -1,0 +1,6 @@
+# Visual Studio Temporary Files to Ignore
+.vs/
+*.ipch
+*.VC.db
+# Add any other large files you don't need, e.g., if you had a large data file:
+# my_huge_data.bin
